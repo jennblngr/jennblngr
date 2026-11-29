@@ -360,11 +360,11 @@
     24,
     22,
     6,
-    0,
-    44,
+    1,
+    45,
     31,
     5,
-    4
+    25
   ],
   "details": [
     {
@@ -3079,11 +3079,11 @@
       "gitlab": 0
     },
     {
-      "github": 0,
+      "github": 1,
       "gitlab": 0
     },
     {
-      "github": 0,
+      "github": 1,
       "gitlab": 44,
       "gitlabByType": {
         "merge_request": 13,
@@ -3113,8 +3113,11 @@
       }
     },
     {
-      "github": 4,
-      "gitlab": 0
+      "github": 24,
+      "gitlab": 1,
+      "gitlabByType": {
+        "commentaire": 1
+      }
     }
   ],
   "updated": "29 nov. 2026",
