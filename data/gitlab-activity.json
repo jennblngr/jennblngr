@@ -2361,6 +2361,12 @@
         "merge_request": 1,
         "push": 1
       }
+    },
+    "2026-11-29": {
+      "count": 1,
+      "byType": {
+        "commentaire": 1
+      }
     }
   }
 }
