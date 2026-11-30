@@ -2371,11 +2371,11 @@
       }
     },
     "2026-11-30": {
-      "count": 14,
+      "count": 24,
       "byType": {
-        "push": 7,
-        "autre": 2,
-        "merge_request": 5
+        "push": 15,
+        "autre": 3,
+        "merge_request": 6
       }
     }
   }
