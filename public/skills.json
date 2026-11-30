@@ -1,5 +1,5 @@
 {
-  "updated": "23 nov. 2026",
+  "updated": "30 nov. 2026",
   "source": "GitHub",
   "repositories": 14,
   "privateRepositories": 5,
@@ -11,8 +11,8 @@
     "vite": 5,
     "pinia": 3,
     "vitest": 1,
-    "eslint": 4,
-    "prettier": 3,
+    "eslint": 5,
+    "prettier": 4,
     "gitlab ci": 1
   }
 }
