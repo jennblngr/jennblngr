@@ -365,7 +365,8 @@
     31,
     5,
     59,
-    24
+    24,
+    3
   ],
   "details": [
     {
@@ -3130,8 +3131,16 @@
         "autre": 3,
         "merge_request": 6
       }
+    },
+    {
+      "github": 0,
+      "gitlab": 3,
+      "gitlabByType": {
+        "merge_request": 2,
+        "push": 1
+      }
     }
   ],
-  "updated": "30 nov. 2026",
+  "updated": "01 déc. 2026",
   "source": "GitHub + GitLab"
 }
