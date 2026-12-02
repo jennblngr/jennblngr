@@ -2386,9 +2386,11 @@
       }
     },
     "2026-12-02": {
-      "count": 2,
+      "count": 9,
       "byType": {
-        "merge_request": 2
+        "merge_request": 5,
+        "push": 3,
+        "autre": 1
       }
     }
   }
