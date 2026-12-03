@@ -2392,6 +2392,13 @@
         "push": 3,
         "autre": 1
       }
+    },
+    "2026-12-03": {
+      "count": 3,
+      "byType": {
+        "push": 2,
+        "merge_request": 1
+      }
     }
   }
 }
