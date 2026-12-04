@@ -368,7 +368,8 @@
     24,
     3,
     9,
-    13
+    13,
+    0
   ],
   "details": [
     {
@@ -3160,8 +3161,12 @@
         "push": 7,
         "autre": 1
       }
+    },
+    {
+      "github": 0,
+      "gitlab": 0
     }
   ],
-  "updated": "03 déc. 2026",
+  "updated": "04 déc. 2026",
   "source": "GitHub + GitLab"
 }
