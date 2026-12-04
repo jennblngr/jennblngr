@@ -2394,12 +2394,20 @@
       }
     },
     "2026-12-03": {
-      "count": 13,
+      "count": 18,
       "byType": {
-        "commentaire": 1,
-        "merge_request": 4,
+        "push": 10,
+        "autre": 2,
+        "merge_request": 5,
+        "commentaire": 1
+      }
+    },
+    "2026-12-04": {
+      "count": 11,
+      "byType": {
+        "merge_request": 3,
         "push": 7,
-        "autre": 1
+        "commentaire": 1
       }
     }
   }
