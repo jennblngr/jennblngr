@@ -2420,10 +2420,19 @@
       }
     },
     "2026-12-06": {
+      "count": 12,
+      "byType": {
+        "push": 6,
+        "merge_request": 6
+      }
+    },
+    "2026-12-07": {
       "count": 8,
       "byType": {
-        "merge_request": 4,
-        "push": 4
+        "commentaire": 2,
+        "push": 2,
+        "autre": 2,
+        "merge_request": 2
       }
     }
   }
