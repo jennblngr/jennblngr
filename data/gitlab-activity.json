@@ -1719,10 +1719,10 @@
       }
     },
     "2026-08-20": {
-      "count": 31,
+      "count": 30,
       "byType": {
         "merge_request": 6,
-        "push": 12,
+        "push": 11,
         "autre": 1,
         "commentaire": 12
       }
@@ -2462,12 +2462,12 @@
       }
     },
     "2026-12-11": {
-      "count": 13,
+      "count": 28,
       "byType": {
-        "autre": 3,
-        "push": 5,
-        "merge_request": 2,
-        "commentaire": 3
+        "commentaire": 4,
+        "autre": 7,
+        "push": 9,
+        "merge_request": 8
       }
     }
   }
