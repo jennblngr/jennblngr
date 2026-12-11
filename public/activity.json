@@ -369,7 +369,7 @@
     34,
     12,
     41,
-    28
+    29
   ],
   "details": [
     {
@@ -3177,7 +3177,7 @@
       }
     },
     {
-      "github": 0,
+      "github": 1,
       "gitlab": 28,
       "gitlabByType": {
         "commentaire": 4,
