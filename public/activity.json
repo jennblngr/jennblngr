@@ -256,7 +256,7 @@
     0,
     0,
     66,
-    31,
+    30,
     27,
     24,
     12,
@@ -369,7 +369,7 @@
     34,
     12,
     41,
-    13
+    28
   ],
   "details": [
     {
@@ -2247,10 +2247,10 @@
     },
     {
       "github": 0,
-      "gitlab": 31,
+      "gitlab": 30,
       "gitlabByType": {
         "merge_request": 6,
-        "push": 12,
+        "push": 11,
         "autre": 1,
         "commentaire": 12
       }
@@ -3178,12 +3178,12 @@
     },
     {
       "github": 0,
-      "gitlab": 13,
+      "gitlab": 28,
       "gitlabByType": {
-        "autre": 3,
-        "push": 5,
-        "merge_request": 2,
-        "commentaire": 3
+        "commentaire": 4,
+        "autre": 7,
+        "push": 9,
+        "merge_request": 8
       }
     }
   ],
