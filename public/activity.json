@@ -366,7 +366,8 @@
     17,
     0,
     74,
-    105
+    105,
+    0
   ],
   "details": [
     {
@@ -3165,8 +3166,12 @@
         "push": 51,
         "commentaire": 10
       }
+    },
+    {
+      "github": 0,
+      "gitlab": 0
     }
   ],
-  "updated": "15 déc. 2026",
+  "updated": "16 déc. 2026",
   "source": "GitHub + GitLab"
 }
