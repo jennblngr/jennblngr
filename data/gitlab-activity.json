@@ -2496,13 +2496,22 @@
       }
     },
     "2026-12-16": {
-      "count": 43,
+      "count": 44,
       "byType": {
-        "push": 12,
+        "push": 13,
         "commentaire": 10,
         "autre": 9,
         "merge_request": 11,
         "issue": 1
+      }
+    },
+    "2026-12-17": {
+      "count": 14,
+      "byType": {
+        "autre": 3,
+        "commentaire": 1,
+        "push": 7,
+        "merge_request": 3
       }
     }
   }
