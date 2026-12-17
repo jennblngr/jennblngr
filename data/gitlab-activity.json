@@ -2506,12 +2506,12 @@
       }
     },
     "2026-12-17": {
-      "count": 14,
+      "count": 29,
       "byType": {
+        "push": 20,
+        "merge_request": 5,
         "autre": 3,
-        "commentaire": 1,
-        "push": 7,
-        "merge_request": 3
+        "commentaire": 1
       }
     }
   }
