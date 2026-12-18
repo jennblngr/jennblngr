@@ -368,7 +368,8 @@
     74,
     105,
     44,
-    29
+    29,
+    0
   ],
   "details": [
     {
@@ -3188,8 +3189,12 @@
         "autre": 3,
         "commentaire": 1
       }
+    },
+    {
+      "github": 0,
+      "gitlab": 0
     }
   ],
-  "updated": "17 déc. 2026",
+  "updated": "18 déc. 2026",
   "source": "GitHub + GitLab"
 }
