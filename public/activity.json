@@ -369,7 +369,7 @@
     105,
     44,
     29,
-    0
+    16
   ],
   "details": [
     {
@@ -3192,7 +3192,12 @@
     },
     {
       "github": 0,
-      "gitlab": 0
+      "gitlab": 16,
+      "gitlabByType": {
+        "push": 7,
+        "merge_request": 8,
+        "commentaire": 1
+      }
     }
   ],
   "updated": "18 déc. 2026",
