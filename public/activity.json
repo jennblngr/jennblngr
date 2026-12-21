@@ -365,7 +365,7 @@
     26,
     0,
     0,
-    1
+    9
   ],
   "details": [
     {
@@ -3141,9 +3141,12 @@
     },
     {
       "github": 0,
-      "gitlab": 1,
+      "gitlab": 9,
       "gitlabByType": {
-        "merge_request": 1
+        "commentaire": 1,
+        "push": 4,
+        "autre": 2,
+        "merge_request": 2
       }
     }
   ],
