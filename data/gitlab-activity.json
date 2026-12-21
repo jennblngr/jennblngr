@@ -2523,9 +2523,12 @@
       }
     },
     "2026-12-21": {
-      "count": 1,
+      "count": 9,
       "byType": {
-        "merge_request": 1
+        "commentaire": 1,
+        "push": 4,
+        "autre": 2,
+        "merge_request": 2
       }
     }
   }
