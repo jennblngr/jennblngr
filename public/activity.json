@@ -366,7 +366,7 @@
     0,
     0,
     9,
-    0
+    12
   ],
   "details": [
     {
@@ -3152,7 +3152,14 @@
     },
     {
       "github": 0,
-      "gitlab": 0
+      "gitlab": 12,
+      "gitlabByType": {
+        "merge_request": 3,
+        "push": 4,
+        "autre": 2,
+        "issue": 1,
+        "commentaire": 2
+      }
     }
   ],
   "updated": "22 déc. 2026",
