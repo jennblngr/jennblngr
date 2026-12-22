@@ -2532,11 +2532,11 @@
       }
     },
     "2026-12-22": {
-      "count": 12,
+      "count": 35,
       "byType": {
-        "merge_request": 3,
-        "push": 4,
-        "autre": 2,
+        "merge_request": 13,
+        "push": 15,
+        "autre": 4,
         "issue": 1,
         "commentaire": 2
       }
