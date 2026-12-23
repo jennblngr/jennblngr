@@ -2540,6 +2540,14 @@
         "issue": 1,
         "commentaire": 2
       }
+    },
+    "2026-12-23": {
+      "count": 29,
+      "byType": {
+        "merge_request": 11,
+        "push": 12,
+        "autre": 6
+      }
     }
   }
 }
