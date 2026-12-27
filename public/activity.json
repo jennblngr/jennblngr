@@ -1,13 +1,6 @@
 {
-  "start": "2025-12-22",
+  "start": "2025-12-29",
   "counts": [
-    30,
-    8,
-    0,
-    0,
-    0,
-    5,
-    0,
     11,
     0,
     0,
@@ -370,53 +363,10 @@
     49,
     0,
     0,
+    0,
     0
   ],
   "details": [
-    {
-      "github": 0,
-      "gitlab": 30,
-      "gitlabByType": {
-        "push": 10,
-        "autre": 2,
-        "merge_request": 9,
-        "commentaire": 9
-      }
-    },
-    {
-      "github": 0,
-      "gitlab": 8,
-      "gitlabByType": {
-        "push": 6,
-        "merge_request": 1,
-        "commentaire": 1
-      }
-    },
-    {
-      "github": 0,
-      "gitlab": 0
-    },
-    {
-      "github": 0,
-      "gitlab": 0
-    },
-    {
-      "github": 0,
-      "gitlab": 0
-    },
-    {
-      "github": 0,
-      "gitlab": 5,
-      "gitlabByType": {
-        "autre": 2,
-        "push": 2,
-        "merge_request": 1
-      }
-    },
-    {
-      "github": 0,
-      "gitlab": 0
-    },
     {
       "github": 0,
       "gitlab": 11,
@@ -3186,8 +3136,12 @@
     {
       "github": 0,
       "gitlab": 0
+    },
+    {
+      "github": 0,
+      "gitlab": 0
     }
   ],
-  "updated": "26 déc. 2026",
+  "updated": "27 déc. 2026",
   "source": "GitHub + GitLab"
 }
