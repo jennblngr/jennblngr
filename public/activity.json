@@ -366,6 +366,7 @@
     0,
     0,
     9,
+    0,
     0
   ],
   "details": [
@@ -3155,8 +3156,12 @@
     {
       "github": 0,
       "gitlab": 0
+    },
+    {
+      "github": 0,
+      "gitlab": 0
     }
   ],
-  "updated": "29 déc. 2026",
+  "updated": "30 déc. 2026",
   "source": "GitHub + GitLab"
 }
